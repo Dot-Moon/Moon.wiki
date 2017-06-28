@@ -46,6 +46,7 @@
 ***
 JSON객체를 처음 봐서 안에 값들을 읽어오는것이 너무 힘들었습니다. 파이썬도 많이 해보지않아서 for문 쓰는법도 익숙하지 않아 더 오래걸린것 같습니다. 
 ## REFERENCE
-http://duongame.tistory.com/282   -폴더찾기 GUI 
-http://pythonstudy.xyz/python/article/205-JSON-%EB%8D%B0%EC%9D%B4%ED%83%80 -JSON객체 
-http://ifyourfriendishacker.tistory.com/2 - Xlwt사용
+* http://duongame.tistory.com/282   -폴더찾기 GUI 
+* http://pythonstudy.xyz/python/article/205-JSON-%EB%8D%B0%EC%9D%B4%ED%83%80 -JSON객체 
+* http://ifyourfriendishacker.tistory.com/2 - Xlwt사용
+* https://wikidocs.net/22 -python 조건문
